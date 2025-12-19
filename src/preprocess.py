@@ -10,7 +10,7 @@ import nltk
 nltk.download('stopwords')
 
 STOPWORDS = set(stopwords.words('english'))
-STEMMER = PorterStemmer
+STEMMER = PorterStemmer()
 
 def clean_text(text: str) -> str:
     text = text.lower()
