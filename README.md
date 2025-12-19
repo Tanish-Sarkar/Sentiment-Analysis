@@ -17,7 +17,9 @@ This project demonstrates an **end-to-end NLP workflow** — from raw text prepr
 > This project intentionally focuses on **strong NLP fundamentals** before moving to modern LLM-based systems.
 
 ---
-
+## UI LOOK
+<img src="https://github.com/Tanish-Sarkar/Sentiment-Analysis/blob/main/outputs/Streamlit%20UI.png" alt="img" width="800px">
+---
 ## 🚀 Project Overview
 
 The system classifies movie reviews as **Positive** or **Negative** using a **TF-IDF + Logistic Regression** pipeline and exposes predictions through:
@@ -170,6 +172,11 @@ curl -X POST "http://127.0.0.1:8000/predict" \
 }
 ```
 
+<h3>Example String</h3>
+<img src="https://github.com/Tanish-Sarkar/Sentiment-Analysis/blob/main/outputs/string.png" alt='img' width="800px"/>  
+#
+<h3>Example Strin Outputg</h3>
+<img src="https://github.com/Tanish-Sarkar/Sentiment-Analysis/blob/main/outputs/prediction.png" alt='img' width="800px"/>  
 ---
 
 ## 🖥️ Interactive UI (Streamlit)
